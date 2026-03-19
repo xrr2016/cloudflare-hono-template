@@ -1,4 +1,5 @@
 ---
+import Card from "../components/Card.astro";
 import Hero from "../components/Hero.astro";
 import { Signup } from "../components/Signup.tsx";
 import Layout from "../layouts/Layout.astro";
@@ -11,5 +12,16 @@ import Layout from "../layouts/Layout.astro";
 	<Hero />
 	<div class="container mx-auto flex justify-center">
 		<Signup />
+	</div>
+	<div class="flex flex-col md:flex-row gap-4 mt-8 p-4">
+		<Card
+			title="Get Interview Tips"
+			description="Get tips tips for your next interview."
+		/>
+		<Card
+			title="Read AI Slop Faster"
+			description="Read AI Slop faster with our tips."
+		/>
+		<Card title="Code Faster" description="Code faster with our tips." />
 	</div>
 </Layout>
