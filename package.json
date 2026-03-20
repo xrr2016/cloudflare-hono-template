@@ -3,14 +3,16 @@
   "version": "0.0.1",
   "type": "module",
   "scripts": {
-    "dev": "bun run --bun astro dev",
-    "build": "bun run --bun astro build",
-    "preview": "bun run --bun astro preview",
-    "astro": "astro",
+    "website:dev": "bun run --bun astro dev",
+    "website:build": "bun run --bun astro build",
+    "website:preview": "bun run --bun astro preview",
+    "website:astro": "astro",
     "fmt": "bun run oxfmt",
     "fmt:check": "bun run oxfmt --check",
     "lint": "bun run oxlint",
-    "lint:fix": "bun run oxlint --fix"
+    "lint:fix": "bun run oxlint --fix",
+    "worker": "bun run wrangler dev",
+    "dev": "concurrently \"bun run website:dev\" \"bun run worker\""
   },
   "dependencies": {
     "@astrojs/react": "^5.0.1",
@@ -18,10 +20,13 @@
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
     "astro": "^6.0.5",
+    "concurrently": "^9.2.1",
+    "hono": "^4.12.8",
     "lucide-react": "^0.577.0",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
-    "tailwindcss": "^4.2.1"
+    "tailwindcss": "^4.2.1",
+    "wrangler": "^4.76.0"
   },
   "devDependencies": {
     "daisyui": "^5.5.19",
