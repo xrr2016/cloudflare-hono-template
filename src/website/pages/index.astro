@@ -1,6 +1,7 @@
 ---
 import Card from "../components/Card.astro";
 import Hero from "../components/Hero.astro";
+import { ServerStatus } from "../components/ServerStutas";
 import { Signup } from "../components/Signup.tsx";
 import Layout from "../layouts/Layout.astro";
 
@@ -24,4 +25,5 @@ import Layout from "../layouts/Layout.astro";
 		/>
 		<Card title="Code Faster" description="Code faster with our tips." />
 	</div>
+	<ServerStatus client:load />
 </Layout>
