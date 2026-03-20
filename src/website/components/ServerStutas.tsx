@@ -12,8 +12,8 @@ export const ServerStatus = () => {
   }, []);
 
   return (
-    <div>
-      <h1>Server Status: {status}</h1>
+    <div className="container mx-auto p-4 text-center">
+      Server Status: {status}
     </div>
   );
 };
